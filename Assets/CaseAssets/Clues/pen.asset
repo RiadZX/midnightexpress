@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 657cdd083265485b8c4447fb76ff2e7d, type: 3}
+  m_Name: pen
+  m_EditorClassIdentifier: Assembly-CSharp::ClueData
+  clueId: pen
+  clueName: Pen
+  description: Half full pink
+  clueImage: {fileID: -7336805681979244506, guid: db031bd0fdee838acb8d55a220230c7b, type: 3}
+  popupImage: {fileID: 5032292865245777435, guid: c32d2b233cf20e1b99548ea97e19b945, type: 3}
+  isKeyClue: 0

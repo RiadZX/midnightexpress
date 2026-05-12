@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6595dbc506a84debaf16f7771f333b28, type: 3}
+  m_Name: journalist
+  m_EditorClassIdentifier: Assembly-CSharp::SuspectData
+  suspectId: journalist
+  displayName: The Journalist
+  bio: 'Name: Jake Wilson
+
+    Nationality: American
+
+
+    Alibi: "Me? I was writing
+    in my journal and wanted to ask the victim something. When I got there the fucking
+    wall was painted red with his brains, and his pillow was gone. Still sends shivers
+    down my spine..."'
+  portrait: {fileID: -926869676919357064, guid: ec9d14a13c879af8a9c6c4f4e8c00e1d, type: 3}

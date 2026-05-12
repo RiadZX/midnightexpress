@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6595dbc506a84debaf16f7771f333b28, type: 3}
+  m_Name: artist
+  m_EditorClassIdentifier: Assembly-CSharp::SuspectData
+  suspectId: artist
+  displayName: The Artiste
+  bio: 'Name: Jean-Claude Dumont
+
+    Nationality: French
+
+
+    Alibi: "I was painting
+    in my room."'
+  portrait: {fileID: -2834165776824230752, guid: 1ed716605e76abbccb815c23f0a8c6a3, type: 3}

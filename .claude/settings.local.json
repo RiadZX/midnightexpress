@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cm version *)",
+      "Bash(/home/rzaid/.var/app/com.unity.UnityHub/config/unityhub/external-modules/plastic/client/cm version *)",
+      "Bash(/home/rzaid/.var/app/com.unity.UnityHub/config/unityhub/external-modules/plastic/client/cm status *)"
+    ]
+  }
+}

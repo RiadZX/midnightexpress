@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d29dd27e24ed4986abf9af624499c3f4, type: 3}
+  m_Name: GameCaseConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameCaseConfig
+  suspects:
+  - {fileID: 11400000, guid: 69c20815a14aad0f3ab65e31f7558d85, type: 2}
+  - {fileID: 11400000, guid: 7cd6449e5c2af4e31ae4b1f424e9baa0, type: 2}
+  - {fileID: 11400000, guid: 8a0232f4433cf48669176a44e94d73ea, type: 2}
+  - {fileID: 11400000, guid: 82377ca6bcae933fe9e6bcb0bd19cafb, type: 2}
+  - {fileID: 11400000, guid: c02f4a3d065f7792a8d7d74e3cd6e6b4, type: 2}
+  murdererSuspectId: aristocrat
+  minimumCluesToAccuse: 1
+  requiredKeyClues: []

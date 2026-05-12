@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 657cdd083265485b8c4447fb76ff2e7d, type: 3}
+  m_Name: camera
+  m_EditorClassIdentifier: Assembly-CSharp::ClueData
+  clueId: camera
+  clueName: Camera
+  description: A classic camera
+  clueImage: {fileID: -4566190091907096745, guid: 20f6a7eddc9348d049d85cb910520354, type: 3}
+  popupImage: {fileID: 8810797020032821281, guid: b206b153095e900eba1a7da7ead2a381, type: 3}
+  isKeyClue: 0

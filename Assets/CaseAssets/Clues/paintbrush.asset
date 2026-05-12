@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 657cdd083265485b8c4447fb76ff2e7d, type: 3}
+  m_Name: paintbrush
+  m_EditorClassIdentifier: Assembly-CSharp::ClueData
+  clueId: paintbrush
+  clueName: Paint Brushes
+  description: Paint brushes... The paint on them is still fresh.
+  clueImage: {fileID: 4552838390712430263, guid: 71d69b880606e20ab8a330f8d7878ed9, type: 3}
+  popupImage: {fileID: -406604091036783092, guid: 5e0feac6c54a5e8f6ac212393d4992e2, type: 3}
+  isKeyClue: 0

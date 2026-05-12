@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6595dbc506a84debaf16f7771f333b28, type: 3}
+  m_Name: chef
+  m_EditorClassIdentifier: Assembly-CSharp::SuspectData
+  suspectId: chef
+  displayName: The Chef
+  bio: 'Name: Giulia Marino
+
+    Nationality: Italian
+
+
+    Alibi: "I was ehhh...
+    Serving that snob at the bar. I ehhh... Excuse my bad english... She ordered
+    cocktails. Went to the toilet once. American came running past when I clean counter.
+    More I don''t know."'
+  portrait: {fileID: 8031948021300411349, guid: 6d67fe7318ab27f2ba54a653b3d880b6, type: 3}
